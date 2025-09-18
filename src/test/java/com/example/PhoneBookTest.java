@@ -12,4 +12,14 @@ public class PhoneBookTest {
         assertEquals(1, count1);
         assertEquals(2, count2);
     }
+
+    @Test
+    public void testFindByNumberReturnsName() {
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("John", "123");
+        phoneBook.add("Jane", "456");
+        assertEquals("John", phoneBook.findByNumber("123"));
+        assertEquals("Jane", phoneBook.findByNumber("456"));
+        assertNull(phoneBook.findByNumber("999"));
+    }
 }

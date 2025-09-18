@@ -9,4 +9,8 @@ public class PhoneBook {
         }
         return nameToNumber.size();
     }
+
+    public String findByNumber(String phoneNumber) {
+        return null;
+    }
 }
