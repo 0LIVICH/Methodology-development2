@@ -22,4 +22,14 @@ public class PhoneBookTest {
         assertEquals("Jane", phoneBook.findByNumber("456"));
         assertNull(phoneBook.findByNumber("999"));
     }
+
+    @Test
+    public void testFindByNameReturnsNumber() {
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("John", "123");
+        phoneBook.add("Jane", "456");
+        assertEquals("123", phoneBook.findByName("John"));
+        assertEquals("456", phoneBook.findByName("Jane"));
+        assertNull(phoneBook.findByName("Alice"));
+    }
 }
