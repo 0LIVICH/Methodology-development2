@@ -32,4 +32,14 @@ public class PhoneBookTest {
         assertEquals("456", phoneBook.findByName("Jane"));
         assertNull(phoneBook.findByName("Alice"));
     }
+
+    @Test
+    public void testPrintAllNamesSortedWithoutExplicitSorting() {
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("Mark", "789");
+        phoneBook.add("Anna", "000");
+        phoneBook.add("John", "123");
+        String result = phoneBook.printAllNames();
+        assertEquals("Anna\nJohn\nMark", result);
+    }
 }
